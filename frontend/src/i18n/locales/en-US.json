@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "code": "en-US",
+    "name": "English",
+    "shortName": "EN"
+  },
+  "app": {
+    "title": "SnapRec",
+    "subtitle": "Region screenshot & screen recorder"
+  },
+  "home": {
+    "screenshot": "Region Screenshot",
+    "screenshotDesc": "Select region · Box / Arrow / Text · Colors · Copy / Save",
+    "record": "Region Record",
+    "recordDesc": "Select region · Red border · Floating bar · Export MP4",
+    "settings": "Settings",
+    "minimizeTray": "Tray",
+    "openFolder": "Open Folder",
+    "currentSaveDir": "Save Location"
+  },
+  "overlay": {
+    "hintScreenshot": "Click to snap to a window, or drag to select any region (ESC to cancel)",
+    "hintRecord": "Click to snap to a window, or drag to select recording region (ESC to cancel)",
+    "toolRect": "Box",
+    "toolArrow": "Arrow",
+    "toolText": "Text",
+    "textPlaceholder": "Type text...",
+    "fontSize": "Size",
+    "color": "Color",
+    "stroke": "Width",
+    "undo": "Undo",
+    "clear": "Clear",
+    "copy": "Copy",
+    "save": "Save",
+    "copyAndSave": "Copy & Save",
+    "longCapture": "Long",
+    "cancel": "Cancel",
+    "startRecord": "Start Recording",
+    "reselect": "Reselect",
+    "magPos": "POS",
+    "magColor": "HEX",
+    "magCopyHint": "Press C to copy HEX",
+    "magCopied": "Copied color: "
+  },
+  "recorder": {
+    "recording": "REC",
+    "paused": "PAUSED",
+    "encoding": "Finalizing MP4...",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop & Save"
+  },
+  "longCapture": {
+    "hint": "Scroll down slowly inside the red box",
+    "saving": "Saving long screenshot...",
+    "edit": "Edit"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "language": "Language",
+    "languageHint": "Extensible via locales/*.json files",
+    "theme": "Theme",
+    "themeLight": "Light (Default)",
+    "themeDark": "Dark",
+    "themeSystem": "Follow System",
+    "saveDir": "Save Directory",
+    "browse": "Browse...",
+    "hotkeyScreenshot": "Global Screenshot Hotkey",
+    "hotkeyRecord": "Global Record Hotkey",
+    "hotkeyHint": "Click box and press key combo (e.g. Alt+1 / Cmd+1)",
+    "hotkeyListening": "Press new key combo...",
+    "autoStart": "Launch at system startup",
+    "autoStartHint": "Starts quietly minimized in the system tray",
+    "minimizeToTray": "Minimize to system tray on close",
+    "minimizeToTrayHint": "Right-click tray icon for Screenshot, Record, Settings or Quit",
+    "showCursor": "Show mouse cursor while recording",
+    "showCursorHint": "Draw mouse pointer in recorded video",
+    "fps": "Recording FPS",
+    "quality": "Video Quality",
+    "qualityStandard": "Standard (Smaller file)",
+    "qualityHigh": "High (Recommended)",
+    "saved": "Settings saved"
+  },
+  "toast": {
+    "savedImage": "Screenshot saved: ",
+    "copiedImage": "Copied to clipboard",
+    "copiedAndSavedImage": "Copied & saved: ",
+    "savedVideo": "Recording saved: ",
+    "errorPrefix": "Error: "
+  }
+}
