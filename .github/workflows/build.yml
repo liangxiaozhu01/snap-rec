@@ -53,7 +53,7 @@ jobs:
 
   build-macos:
     name: Build macOS (Universal - Apple Silicon + Intel)
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
