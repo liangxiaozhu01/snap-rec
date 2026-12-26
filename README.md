@@ -6,6 +6,15 @@
 * **现代高效**：Go 负责底层抓屏、剪贴板、系统托盘、全局快捷键和录屏边框；前端 WebView 负责流畅的交互界面、标注绘制以及 WebCodecs H.264 硬件编码封装 MP4。
 * **多语言可扩展**：内置简体中文与英文，支持通过新增 JSON 语言包零代码扩展更多语言。
 
+## 界面预览
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/home.png" alt="主界面" width="380" /><br /><sub>主界面</sub></td>
+    <td align="center"><img src="docs/images/settings.png" alt="设置页面" width="380" /><br /><sub>设置页面</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## 一、核心功能
